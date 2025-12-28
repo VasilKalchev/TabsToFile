@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "TabsToFile",
+  "description": "Export the current window’s tabs into a reusable launcher file (.desktop or .bat) and reopen them with one click.",
+  "version": "1.0.0",
+
+  "action": {
+    "default_title": "Save tabs to file"
+  },
+
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+
+  "options_page": "options.html",
+
+  "permissions": [
+    "tabs",
+    "downloads",
+    "storage"
+  ],
+
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
