@@ -1,13 +1,15 @@
-# TabsToFile
-
-![Logo][logo-img]
+<h1>
+  <img src="src/icons/icon48.png" alt="TabsToFile icon" width="32" style="vertical-align: middle;">
+  TabsToFile
+</h1>
 
 Export your current browser window’s tabs into a file and reopen them later with one click.
 
-![Manifest V3](https://img.shields.io/badge/Manifest-V3-blue)
-![Platform](https://img.shields.io/badge/Platform-Chrome%20%7C%20Vivaldi-green)
-![License](https://img.shields.io/badge/License-MIT-yellow)
-![GitHub release](https://img.shields.io/github/v/release/VasilKalchev/tabs-to-file)
+![GitHub release](https://img.shields.io/github/v/release/VasilKalchev/TabsToFile?style=flat-square&logo=github&logoColor=white&color=1cb3e4)
+![Manifest V3](https://img.shields.io/badge/Manifest-V3-blue?style=flat-square&color=blueviolet)
+![Platform](https://img.shields.io/badge/Platform-Chrome%20%7C%20Vivaldi-green?style=flat-square&color=orange)
+![License](https://img.shields.io/badge/license-MIT-lightgrey.svg?style=flat-square)
+
 
 TabsToFile saves your open tabs as a native launcher file:
 - **Linux:** `.desktop`
@@ -15,7 +17,6 @@ TabsToFile saves your open tabs as a native launcher file:
 
 The saved file can be used even when the extension is not installed.
 
----
 
 ## Features
 
@@ -26,7 +27,6 @@ The saved file can be used even when the extension is not installed.
 - Browser selection via options page
 - No cloud, no sync, no tracking
 
----
 
 ## How it works
 
@@ -38,7 +38,6 @@ The saved file can be used even when the extension is not installed.
 
 Tabs are restored using standard browser command-line arguments.
 
----
 
 ## Installation (from GitHub)
 
@@ -49,7 +48,6 @@ Tabs are restored using standard browser command-line arguments.
 4. Click **Load unpacked**
 5. Select the `TabsToFile/` folder
 
----
 
 ## Configuration
 
@@ -59,7 +57,6 @@ Open the extension options page to select your browser:
 
 This is required because Vivaldi identifies itself as Chrome.
 
----
 
 ## Permissions
 
@@ -69,7 +66,6 @@ This is required because Vivaldi identifies itself as Chrome.
 
 All processing is local. No data leaves your machine.
 
----
 
 ## Development notes
 
@@ -78,6 +74,3 @@ All processing is local. No data leaves your machine.
 - No inline scripts (CSP-safe)
 
 See `docs/DEVELOPMENT.md` for implementation details.
-
-
-[logo-img]: https://raw.githubusercontent.com/VasilKalchev/TabsToFile/master/src/icons/icon128.png
